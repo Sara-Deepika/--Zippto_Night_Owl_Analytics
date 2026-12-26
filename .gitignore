@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+secrets.toml
+
+data/raw/
+data/processed/
+outputs/zippto_analysis.sqlite
